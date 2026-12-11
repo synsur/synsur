@@ -12,4 +12,4 @@ Most of it works with Wi-Fi off. None of it asks for an account.
 | **[VocabExpand](https://vocabexpand.com)** | iOS | One sharp word a day, zero data collected |
 | **[StepPet](https://revhance.com)** | iOS | Walking pet in Apple Health & Dynamic Island |
 
-<sub>App code stays private. Public repos here are releases, web builds, and [komalgill.com](https://komalgill.com).</sub>
+<sub>App code stays private. Public repos here are releases, web builds, and [komalgill.ca](https://komalgill.ca).</sub>
