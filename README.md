@@ -1,8 +1,4 @@
-### Komal Gill
-
 Founder of [Revhance Inc.](https://revhance.com) in Toronto, Canada. Building native Apple apps and local-first software without bloat or trackers.
-
-[komalgill.com](https://komalgill.com) · [revhance.com](https://revhance.com) · [komal@revhance.com](mailto:komal@revhance.com)
 
 ---
 
