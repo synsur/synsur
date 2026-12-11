@@ -1,17 +1,15 @@
-Founder of [Revhance Inc.](https://revhance.com) in Toronto, Canada. Building native Apple apps and local-first software without bloat or trackers.
+Toronto. Building small, fast software through [Revhance Inc.](https://revhance.com) — native Mac/iOS apps, offline finance tools, and audio utilities.
 
----
+Most of it works with Wi-Fi off. None of it asks for an account.
 
-#### Selected Software
-
-| Project | Platform | Summary |
+| | | |
 | :--- | :--- | :--- |
-| **[verge](https://ontheverge.app)** | Swift · macOS | 8-pixel screen-edge task utility with zero trackers ([releases](https://github.com/synsur/verge-releases)) |
-| **[SelfAudit](https://selfaudit.org)** | Web · Local-first | 13 browser finance tools that run in Airplane Mode |
-| **[RhymeCut](https://rhymecut.com)** | Web · Audio & Video | Multi-syllable rhyme breakdowns and beat-intact vocal clean edits |
-| **[Pretrack](https://pretrack.app)** | Web · Offline Audio | Zero-upload BPM/key lock, Vocal Pocket EQ, and beat repair |
-| **[Factful](https://factful.app)** | Swift · iOS & iPadOS | Verified daily facts with primary-source citations |
-| **[VocabExpand](https://vocabexpand.com)** | Swift · iOS | Daily vocabulary and spoken drills; App Store Data Not Collected |
-| **[StepPet](https://revhance.com)** | Swift · iOS | On-device Apple Health & Dynamic Island walking companion |
+| **[verge](https://ontheverge.app)** | macOS | 8px task bar tucked at your screen edge ([releases](https://github.com/synsur/verge-releases)) |
+| **[SelfAudit](https://selfaudit.org)** | Web | 13 finance tools that run in Airplane Mode |
+| **[RhymeCut](https://rhymecut.com)** | Web | Multi-syllable rhyme breakdowns & beat-intact clean edits |
+| **[Pretrack](https://pretrack.app)** | Web | Zero-upload BPM/key lock, Vocal Pocket EQ & beat repair |
+| **[Factful](https://factful.app)** | iOS | Verified weird facts, tear-off card |
+| **[VocabExpand](https://vocabexpand.com)** | iOS | One sharp word a day, zero data collected |
+| **[StepPet](https://revhance.com)** | iOS | Walking pet in Apple Health & Dynamic Island |
 
-*Core application repositories live privately under Revhance Inc. Public repositories here host release distribution, static web builds, and personal site code.*
+<sub>App code stays private. Public repos here are releases, web builds, and [komalgill.com](https://komalgill.com).</sub>
