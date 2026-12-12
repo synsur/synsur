@@ -1,6 +1,4 @@
-Toronto. Building small, fast software through [Revhance Inc.](https://revhance.com) — native Mac/iOS apps, offline finance tools, and audio utilities.
-
-Most of it works with Wi-Fi off. None of it asks for an account.
+Building whatever I feel like through [Revhance Inc.](https://revhance.com)
 
 | | | |
 | :--- | :--- | :--- |
